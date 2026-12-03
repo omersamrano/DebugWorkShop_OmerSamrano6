@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="MyPointExactly.vcxproj" Id="2d4827a6-dc4c-43f0-ab07-33e5522df1e4" />
+</Solution>
